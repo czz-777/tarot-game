@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 480" width="300" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8f0dc"/>
+      <stop offset="50%" style="stop-color:#ebe3cc"/>
+      <stop offset="100%" style="stop-color:#dcc9a8"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#d4a84b"/>
+      <stop offset="100%" style="stop-color:#8b6914"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="480" fill="url(#bg)" rx="12"/>
+  <rect x="8" y="8" width="284" height="464" fill="none" stroke="url(#gold)" stroke-width="4" rx="8"/>
+  <rect x="16" y="16" width="268" height="448" fill="none" stroke="#8b6914" stroke-width="1" rx="6" opacity="0.5"/>
+  <text x="150" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#8b6914" letter-spacing="3">MAJOR ARCANA</text>
+  <text x="150" y="200" text-anchor="middle" font-family="Georgia,serif" font-size="72" fill="#b8860b" opacity="0.35">✦</text>
+  <text x="150" y="240" text-anchor="middle" font-family="Georgia,serif" font-size="36" font-weight="bold" fill="#3d2914">隐士</text>
+  <text x="150" y="280" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-style="italic" fill="#5c4033">The Hermit</text>
+  <text x="150" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#8b6914">09</text>
+  <path d="M40 360 Q150 340 260 360" fill="none" stroke="#b8860b" stroke-width="1" opacity="0.6"/>
+  <path d="M60 100 Q150 80 240 100" fill="none" stroke="#b8860b" stroke-width="1" opacity="0.4"/>
+</svg>

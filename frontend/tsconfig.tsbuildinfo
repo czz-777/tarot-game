@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/spread.tsx","./src/components/tarotcardview.tsx","./src/hooks/usetarotdeck.ts","./src/lib/localinterpret.ts"],"version":"5.7.3"}
